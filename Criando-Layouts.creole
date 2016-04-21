@@ -1,0 +1,34 @@
+Para criar um novo Layout de Banco é preciso primeiramente baixar e ler a documentação oficial.
+
+Como exemplo vou criar o Layout de remessa do Banestes, e tentar registrar cada etapa do desenvolvimento.
+
+== Documentação
+
+Encontre a documentação oficial do banco, neste caso [acesse a página de documentação do Banco Banestes](http://www.banestes.com.br/downloads/index.html)
+vá no item 'Sistemas de Cobrança e Arrecadação' e depois escolha o layout apropriado, no caso usarei o 'Layout de Cobrança - CNAB 400 posições'
+
+Do arquivo PDF baixada dia 21/02/2016, com 45 página as principais informações então:
+
+Para gerar o arquivo CNAB 400 e processar o retorno é preciso definir a estrutura especificada as páginas
+|Página|Secção|Título
+| 7 | 5.1.1 | Registro Header
+| 8 | 5.1.2 | Registro Transação
+| 13 | 5.1.6 | Registro Trailler
+| 13 | 6.1.1 | Registro Header
+| 14 | 6.1.2 | Registro Transação
+| 15 | 6.1.3 | Registro Trailler
+
+Note que há alguns tipos de registros opcionais, então logico, que estes devem ser implementados apenas quando necessário.
+
+Também é muito importante entender bem os critérios de geração do nosso numero, neste caso está especificado no Anexo II (pág 16), que comporta 8 dígitos, com 2 dígitos verificadores.
+
+Em todos os demais anexos, é sempre bom dar uma breve olhada, mesmo se não for usado, para que os campos do arquivo sejam preenchidos da forma correta.
+
+Na secção 8.2.1 (Pág 31) tem a especificação do campo livre, de 25 dígitos, para a geração do boleto.
+
+== Ambiente de teste
+
+== Criando as novas classes
+
+== Homologando
+

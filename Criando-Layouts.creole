@@ -4,8 +4,7 @@ Como exemplo vou criar o Layout de remessa do Banestes, e tentar registrar cada 
 
 == Documentação
 
-Encontre a documentação oficial do banco, neste caso [acesse a página de documentação do Banco Banestes](http://www.banestes.com.br/downloads/index.html)
-vá no item 'Sistemas de Cobrança e Arrecadação' e depois escolha o layout apropriado, no caso usarei o 'Layout de Cobrança - CNAB 400 posições'
+Encontre a documentação oficial do banco, neste caso acesse a página de documentação do Banco Banestes (http://www.banestes.com.br/downloads/index.html) vá no item 'Sistemas de Cobrança e Arrecadação' e depois escolha o layout apropriado, no caso usarei o 'Layout de Cobrança - CNAB 400 posições'
 
 Do arquivo PDF baixada dia 21/02/2016, com 45 página as principais informações então:
 

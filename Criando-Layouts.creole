@@ -87,4 +87,42 @@ Assim agora está validado as classes inicialmente desenvolvida, e agora pode-se
 
 == Criando as novas classes
 
+```CS
+public void Init(CedenteInfo cedente, LayoutTipo modelo)
+{
+    string[] cBanco = cedente.Banco.Split('-');
+    Bancos banco = (Bancos)CobUtil.GetInt(cBanco[0]);
+
+    if (modelo == LayoutTipo.CNAB400)
+    {
+        if (banco == Bancos.SANTANDER || banco == Bancos.BANESPA_SANTANDER)
+            cnab = new CNAB400Santander();
+        else if (banco == Bancos.BRADESCO)
+            cnab = new CNAB400Bradesco();
+        else if (banco == Bancos.ITAU)
+            cnab = new CNAB400Itau();
+        else if (banco == Bancos.BANCO_DO_BRASIL)
+            cnab = new CNAB400BB();
+        else if (banco == Bancos.SICREDI)
+            cnab = new CNAB400Sicredi();
+        else if (banco == Bancos.UniCred)
+            cnab = new CNAB400UniCred();
+        else if (banco == Bancos.BANESTES) // Em homologação
+            cnab = new CNAB400Banestes();
+    }
+    else // CNAB240
+    {
+        if (banco == Bancos.CAIXA_ECONOMICA_FEDERAL)
+            cnab = new CNAB240Caixa();
+        else if (banco == Bancos.SICOOB)
+            cnab = new CNAB240Sicoob();
+    }
+
+    if (cnab == null)
+        throw new Exception("Banco " + banco.ToString() + " não implementado para " + modelo);
+
+    cnab.Cedente = Util.Clone(cedente) as CedenteInfo;
+}
+```
+
 == Homologando

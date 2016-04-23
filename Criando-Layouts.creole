@@ -83,7 +83,7 @@ Linha Digitável Gerada: 02190.00106 29700.007734 00704.021823 3 11590000013150
 
 Assim agora está validado as classes inicialmente desenvolvida, e agora pode-se começar a criar e modificar as demais classes para implantar a geração da remessa, pois todos os outros testes também foram validados.
 
-
+{{https://raw.githubusercontent.com/impactro/Boleto-Test/master/DOC/banestes-teste.png|Teste Banestes}}
 
 == Criando as novas classes
 

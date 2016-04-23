@@ -27,7 +27,64 @@ Na secção 8.2.1 (Pág 31) tem a especificação do campo livre, de 25 dígitos
 
 == Ambiente de teste
 
+Eu já gostava muito de criar testes automatizados para facilitar validar compatibilidade e logica legada, mas depois que fiz a pós-graduação em engenharia de software, vi que é fundamental já para começar da forma certa garantindo assim qualidade:
+
+// Test Driven Development (TDD) ou em português Desenvolvimento guiado por testes é uma técnica de desenvolvimento de software que baseia em um ciclo curto de repetições: Primeiramente o desenvolvedor escreve um caso de teste automatizado que define uma melhoria desejada ou uma nova funcionalidade. (https://pt.wikipedia.org/wiki/Test_Driven_Development) //
+
+Assim, peguei o exemplo da Caixa: https://github.com/impactro/Boleto-Test/blob/master/Caixa.cs
+
+E criei um novo para o Banestes: https://github.com/impactro/Boleto-Test/blob/master/Banestes.cs
+
+Eu já tinha pronto o boleto sem registro do Banestes, então a geração do campo livre já funcionava, e assim os parâmetros mínimos já estavam definidos, portanto antes de começar a mudar as coisas e revalidar, o teste me garante que as novas alterações serão compatível com o código já existente.
+
+Na página 38 tem uma linha digitável válida de exemplo: 02190.00007 17800.006573 33154.021415 3 10270000007500
+
+Usando o programa de descodificação: http://exemplos.boletoasp.com.br/BoletoNet/FuncTeste_DecodIPTE.aspx
+
+E a tabela de fator de vencimento: http://exemplos.boletoasp.com.br/BoletoNet/FuncTeste_FatVenc.aspx
+
+Temos a linha digitável: 021.9.3.1027.0000007500-0000017800006573315402141
+
+Na página 31 há a descrição do campo livre, que é chamado de chave "Asbace", onde
+{{{
+1234567812345678901112312
+NNNNNNNNCCCCCCCCCCCR021DD
+0000017800006573315402141
+
+Nosso Número: 178
+Nº da Conta Corrente: 6573315
+Carteira: 4 (Com registro)
+Da tabela de fator de vencimento tem-se que 1027 => 30/07/2000
+E o valor: R$ 75,00
+
+E como conclusão gera-se a linha digitável: 02190.00007 17800.006573 33154.021415 7 10270000007500
+Mas note e compare com o exemplo..........: 02190.00007 17800.006573 33154.021415 3 10270000007500
+Perceba que o digito de verificação deu 7, e não 3! E ai qual o problema???
+A documentação do banco está errada, para variar!
+Por isso o processo de homologação é necessário sempre.
+
+}}}
+
+Mas na página 24 há outro exemplo melhor: 021.9.3.1159.0000013150-0001029700007730070402182 e neste tudo funciona certinho!
+
+{{{
+1234567812345678901112312
+NNNNNNNNCCCCCCCCCCCR021DD
+0001029700007730070402182
+
+Nosso Número: 10297
+Nº da Conta Corrente: 7730070
+Carteira: 4 (Com registro)
+Da tabela de fator de vencimento tem-se que 1159 => 09/12/2000
+E o valor: R$ 131,50
+
+Linha Digitável Gerada: 02190.00106 29700.007734 00704.021823 3 11590000013150
+}}}
+
+Assim agora está validado as classes inicialmente desenvolvida, e agora pode-se começar a criar e modificar as demais classes para implantar a geração da remessa, pois todos os outros testes também foram validados.
+
+
+
 == Criando as novas classes
 
 == Homologando
-

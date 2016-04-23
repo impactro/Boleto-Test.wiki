@@ -87,6 +87,10 @@ Assim agora está validado as classes inicialmente desenvolvida, e agora pode-se
 
 == Criando as novas classes
 
+A primeira etapa é criar uma nova classe exclusiva para tratar esse layout, no caso usei como base o CNAB400 do Itau (copiei e colei). Isso porque já é um banco bem estável e homologado a muito tempo, então a ideia é alterar o código do Itau para Virar o do Banestes.
+
+Na Classe 'LayoutBancos', é preciso editar o metodo 'Init()' para dar suporte ao novo banco.
+
 ```CS
 public void Init(CedenteInfo cedente, LayoutTipo modelo)
 {
@@ -124,5 +128,7 @@ public void Init(CedenteInfo cedente, LayoutTipo modelo)
     cnab.Cedente = Util.Clone(cedente) as CedenteInfo;
 }
 ```
+
+Em seguida é a parte mais trabalhosa, editar os enumeradosres de estrutura: 'CNAB400Header1Banestes' e 'CNAB400Remessa1Banestes', em geral há muitos campos parecidos, mas nunca são todos iguais.
 
 == Homologando

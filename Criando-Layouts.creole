@@ -131,4 +131,39 @@ public void Init(CedenteInfo cedente, LayoutTipo modelo)
 
 Em seguida é a parte mais trabalhosa, editar os enumeradosres de estrutura: 'CNAB400Header1Banestes' e 'CNAB400Remessa1Banestes', em geral há muitos campos parecidos, mas nunca são todos iguais.
 
+Os campos fazem parte de um enumerador, onde cada membro recebe um atributo com as informações de tamanho e tipo de dados, como no exemplo abaixo
+```CS
+        /// <summary>
+        /// Mensagem a ser impressa no campo instrução
+        /// </summary>
+        [RegFormat(RegType.PX, 40)] // 352-391
+        Mensagem,
+
+        /// <summary>
+        /// COMPLEMENTO DO REGISTRO 
+        /// </summary>
+        [RegFormat(RegType.P9, 2)] // 392-393
+        Filler,
+
+        /// <summary>
+        /// COMPLEMENTO DO REGISTRO 
+        /// </summary>
+        [RegFormat(RegType.P9, 1)] // 394-394
+        Moeda,
+```
+
+A maioria dos campos virão da instancia do BoletoInfo, mas nem tudo está la, pois há campos exclusivos para cada banco, neste caso há o metodo 'SetRegEnumValue' que permite definir os campos individuais exclusivos de cada banco e layout
+
+```CS
+boleto.SetRegEnumValue(CNAB400Remessa1Banestes.Mensagem, "Mensagem a ser impressa..."); // 352-391
+```
+
+Veja como ficou o teste unitário para homologação:
+
+https://github.com/impactro/Boleto-Test/blob/master/Banestes.cs#L43
+
 == Homologando
+
+Eu não tenho acesso ao cliente, muito menos a conta do cliente junto ao banco, assim a homologação deve ser feita com ajuda do integrador, que tem acesso ao cliente, as vezes é o cliente que tem que passar o arquivo ao banco, há casos que é tudo por e-mail, ou dentro do bankline, ou com algum painel com senha.
+
+A ideia é que o integrador, preencha o exemplo com dados do cliente, e gere os arquivos de remessa e boletos, envie isso ao banco pelo canal apropriado, e o banco irá fazer a critica, apontar possíveis erros, dai, esta resposta pode ser encaminhada a mim, e eu arrumo o que for preciso, mando novamente para o integrador uma nova versão atualizada, e o processo reinicia novamente até em fim estar tudo certo.

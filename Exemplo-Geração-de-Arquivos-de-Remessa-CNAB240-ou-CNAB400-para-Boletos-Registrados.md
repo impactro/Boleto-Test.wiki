@@ -1,1 +1,0 @@
-# Exemplo Geração de Arquivos de Remessa CNAB240 ou CNAB400 para Boletos Registrados

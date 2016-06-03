@@ -6,3 +6,5 @@ Veja mais:
 * [Bancos Suportados](https://github.com/impactro/Boleto-Test/wiki/Bancos-Suportados)
 * [História e Continuidade](https://github.com/impactro/Boleto-Test/wiki/Continuidade)
 * [Espécie de Documento](https://github.com/impactro/Boleto-Test/wiki/Esp%C3%A9cies-de-Documento)
+* [Exemplo de geração de Remessas CNAB](https://github.com/impactro/Boleto-Test/wiki/Exemplo-de-Remessa-CNAB)
+

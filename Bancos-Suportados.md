@@ -3,13 +3,13 @@ Na lista abaixo há a relação de todos os bancos suportados para a geração d
 
 Código | Banco | Retorno | Remessa
 ---|---|---|---|
-001 | Banco do Brasil | CNAB400: 1 / CNAB240: 1 | CNAB400: 1
+001 | Banco do Brasil | CNAB400: 1 | CNAB400: 1
 021 | Banestes
 027 | Besc
-033 | Banespa Santander | CNAB400: 1 | CNAB400: 1
+033 | Banespa Santander | CNAB400: 1  | CNAB400: 1 / (CNAB240: P,Q :homologando)
 041 | Barinsul
 047 | Banese
-047 | BRB
+047 | BRB | - | (CNAB400 homologando)
 091 | UniCred | - | CNAB400: 1
 104 | Caixa Económica Federal | CNAB240: T | CNAB400: P,Q
 151 | Nossa Caixa
@@ -23,7 +23,7 @@ Código | Banco | Retorno | Remessa
 409 | Unibanco
 422 | Safra
 745 | CitiBank
-748 | Sicredi | - | CNAB400: 1
+748 | Sicredi | CNAB400 | CNAB400: 1
 756 | SICOOB | CNAB240: T | CNAB400: P,Q
 
 Devido as inúmeras demandas e personalizações individuais de cada banco está cada vez mais complicado manter o projeto de forma simples garantindo a compatibilidade, por isso agora meu foco é a venda dos fontes, assim você pode se basear em qualquer um dos boletos já existente e implementar o que faltar e adaptar da forma que desejar.

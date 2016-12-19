@@ -3,7 +3,7 @@ Na lista abaixo há a relação de todos os bancos suportados para a geração d
 
 Código | Banco | Retorno | Remessa
 ---|---|---|---|
-001 | Banco do Brasil | CNAB400: 1 | CNAB400: 1
+001 | Banco do Brasil | CNAB400: 1 / CNAB240: 1 | CNAB400: 1
 021 | Banestes
 027 | Besc
 033 | Banespa Santander | CNAB400: 1 | CNAB400: 1

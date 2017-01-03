@@ -4,10 +4,15 @@ Eu comecei a desenvolver esse componente aproximadamente 2003 em .Net 1.1, comec
 
 Depois eu refiz o componente em ASP 3 Clássico, e em junho de 2005, criei o site e comecei a comercializar a DLL fechada ou os fontes.
 
-Boleto sem registro sempre foi o foco do componente, mas nos 6 últimos anos para cá vem crescendo muito a demanda de registros, e tenho feito alguns, mas agora há uma obrigatoriedade da febraban de que todos os boletos devem ser registrados, e todos os sistemas de cobrança devem ser migrados até o final de 2016. [Veja mais](http://www.febraban.org.br/Acervo1.asp?id_texto=2660&id_pagina=85&palavra=)
+Boleto sem registro sempre foram o foco do componente, mas nos 6 últimos anos para cá foi crescendo muito a demanda de boletos registrados, mas agora há uma obrigatoriedade da febraban de que todos os boletos devem ser registrados, e todos os sistemas de cobrança devem ser migrados até o final de 2016. [Veja mais](http://www.febraban.org.br/Acervo1.asp?id_texto=2660&id_pagina=85&palavra=)
 
-O componente nasceu compatível com VB6, por isso não uso muito recursos e chamadas que só funcionam em .Net, e há clientes que ainda usam .Net 2.0 por isso não costumo usar muito os recursos mais novos do C#, mesmo Generics, Templates evito usar, mas toda a classe de tratamento de remessa Reg<T> e Layout é quase ilegível para quem é iniciante.
+O componente nasceu compatível com VB6, por isso não uso muito recursos e chamadas que só funcionam em .Net, e há clientes que ainda usam .Net 2.0 por isso não costumo usar muito os recursos mais novos do C#, mesmo Generics, Templates evito usar para manter a compatibilidade com BV6, mas toda a classe de tratamento de remessa Reg<T> e Layout é quase ilegível para quem é iniciante em C#
 
 ## Fim da compatibilidade
 
 Sempre tentei manter o máximo de compatibilidade com versões anteriores, mas a partir de agora, fevereiro de 2016, não será mais possível, inclusive não dá nem para garantir que os arquivos gerados em versão anterior serão iguais a novas versões, por isso que fiz esse projeto de teste, para que junto com quem quiser colaborar eu possa tentar garantir uma melhor compatibilidade, mas sei que ao implantar mais tipos de registros opcionais, ou tratar condições que anteriormente eu não tratava, logico que o arquivo será gerado diferente, e passarei a ter um novo modelo de teste.
+
+Também já a algum tempo só vendo a versão da DLL com os fontes, para que todos os clientes possam ajustar, melhorar, e implementar novos itens, de acordo com sua necessidade, pois como dito acima não dá para garantir a continuidade, os bancos tem mudado várias regras, e criado novos layouts e carteiras, e cada cliente usa de forma diferente.
+
+Os fontes, e exemplos são fornecidos como estão, e já foram testados em pelo menos um cliente, mas podem não servir em algum outro escopo, mas com os fontes cada cliente poderá fazer o ajuste que precisar.
+

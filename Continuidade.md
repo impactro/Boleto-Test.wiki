@@ -16,3 +16,4 @@ Também já a algum tempo só vendo a versão da DLL com os fontes, para que tod
 
 Os fontes, e exemplos são fornecidos como estão, e já foram testados em pelo menos um cliente, mas podem não servir em algum outro escopo, mas com os fontes cada cliente poderá fazer o ajuste que precisar.
 
+Agora leia mais sobre como pretendo continuar com [Fim do Boleto sem registro](https://github.com/impactro/Boleto-Test/wiki/Fim-do-boletos-sem-registro)

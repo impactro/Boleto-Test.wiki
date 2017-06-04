@@ -29,12 +29,12 @@ Conhecido o cenário atual segue novas premissas:
 * Sem suporte nativo para linguagens legadas como VB6, Delphi ou outras por ActiveX (TLB), mas é totalmente possível mas não darei mais suporte nativo.
 * O componente será sempre "Básico", ou seja o minimo necessário para ser aceito por um banco, assim como o atual, as implementações de registros opcionais, customizações de layout, é por conta de cada programador que vier a usar o projeto, da mesma forma que a integração a sua solução.
 
-### Onde eu ganho abrindo os fontes?
+Onde eu ganho abrindo os fontes?
 
 **Venda de consultoria** será o novo foco, pois integrar está cada vez mais difícil, e se tornou inviável criar um único componente totalmente genérico, compatível com diversos bancos, que ainda tenha várias funcionalidades legadas, com inúmeros exemplos, não dá mais.
 
-## E a versão atual
+# E a versão atual? ainda está a venda?
 
-A versão atual continuo comercializando normalmente com os fontes totalmente funcionais como estão, cumprindo os requisitos atuais da febraban, com a geração de arquivos de remessa e tratamento dos campos básicos de retorno.
+**Sim**, a versão atual continuo comercializando normalmente, somente os fontes como estão, cumprindo os requisitos atuais da febraban, com a geração de arquivos de remessa e tratamento dos campos básicos de retorno.
 
 Acesse meu site [BoletoASP](http://www.boletoasp.com.br) cadastre-se e faça sua compra, que estará assim você estará ajudando a viabilizar este projeto.

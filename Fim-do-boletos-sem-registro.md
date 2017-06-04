@@ -22,13 +22,19 @@ Antes de eu falar o que pretendo mudar é importante entendermos o cenário orig
 
 Conhecido o cenário atual segue novas premissas:
 
-* Finalização do "BoletoASP" **Impactro.Cobranca.DLL**, se der, talvez eu faça pequenos últimos ajustes.
-* Novo projeto **Boleto.Cobranca.DLL** onde pretendo aproveitar diversas rotinas, mas sem nenhum obrigatoriedade de compatibilidade com a versão anterior, e provavelmente será "Open Source", mas não aceitarei "pull request" de qualquer desconhecido.
-* Deverá já iniciar compatível com .Net Core (para multi plataforma: Linux, Windows, MAC), .Net 4.6, MVC, e WPF
-* Totalmente previsível com diversos testes unitários para garantir sempre a total compatibilidade.  
+* Finalização do "BoletoASP" **Impactro.Cobranca.DLL**, mantenho o projeto fazendo apenas pequenos ajustes.
+* Novo projeto **Boleto.Cobranca.DLL** onde pretendo aproveitar diversas rotinas, mas sem nenhum obrigatoriedade de compatibilidade com a versão anterior, e provavelmente será "Open Source", mas não aceitarei "pull request" de qualquer desconhecido, isso é uma ideia nova, que ainda não iniciei, e nem tenho prazo para fazer, ou se conseguirei fazer.
+* Este novo projeto já iniciarei em .Net Core (para multi plataforma: Linux, Windows, MAC), .Net 4.6, MVC, e WPF
+* Será totalmente previsível com diversos testes unitários para garantir sempre a total compatibilidade.  
 * Sem suporte nativo para linguagens legadas como VB6, Delphi ou outras por ActiveX (TLB), mas é totalmente possível mas não darei mais suporte nativo.
 * O componente será sempre "Básico", ou seja o minimo necessário para ser aceito por um banco, assim como o atual, as implementações de registros opcionais, customizações de layout, é por conta de cada programador que vier a usar o projeto, da mesma forma que a integração a sua solução.
 
 ### Onde eu ganho abrindo os fontes?
 
 **Venda de consultoria** será o novo foco, pois integrar está cada vez mais difícil, e se tornou inviável criar um único componente totalmente genérico, compatível com diversos bancos, que ainda tenha várias funcionalidades legadas, com inúmeros exemplos, não dá mais.
+
+## E a versão atual
+
+A versão atual continuo comercializando normalmente com os fontes totalmente funcionais como estão, cumprindo os requisitos atuais da febraban, com a geração de arquivos de remessa e tratamento dos campos básicos de retorno.
+
+Acesse meu site [BoletoASP](http://www.boletoasp.com.br) cadastre-se e faça sua compra, que estará assim você estará ajudando a viabilizar este projeto.

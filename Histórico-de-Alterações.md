@@ -1,5 +1,10 @@
 # Ultimas alterações
 
+Conheça o [Nuget StandardBoletoNet](https://www.nuget.org/packages/StandardBoletoNet/1.7.2)
+
+2017-07-02 Último Release
+Algumas correções no Itau
+
 2017-02-13 Ocorrência no Itau
 
 2017-02-13 Formato da data no Header ITAU e BANESTES

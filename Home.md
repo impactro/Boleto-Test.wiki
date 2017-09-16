@@ -10,11 +10,11 @@ Os boletos sem registros serão extintos, conheça os prazos e leia os itens sug
 * [Espécie de Documento](https://github.com/impactro/Boleto-Test/wiki/Esp%C3%A9cies-de-Documento)
 * [Exemplo de geração de Remessas CNAB](https://github.com/impactro/Boleto-Test/wiki/Exemplo-de-Remessa-CNAB)
 
-Este projeto está encerrado por não ser mais viável financeiramente (descontinuado em 02/07/2017), embora seja ainda bem funcional, por isso estou fornecendo a última versão gratuitamente com os exemplos de uso como estão.
+Este projeto está encerrado por não ser mais viável financeiramente (descontinuado em 02/07/2017), embora seja ainda bem funcional, por isso estou fornecendo a última versão gratuitamente da DLL fechada com os exemplos de uso como estão.
 
-Quem quiser comprar os fontes como estão, basta acessar o site [www.boletoasp.com.br](http://www.boletoasp.com.br) e ajustar o que precisar, ou implementar o que faltar.
+Não é mais possível comprar os fontes, e não pretendo abri-los abertamente tão cedo pois não acho justo com os últimos compradores.
 
-Estarei fornecendo suporte apenas por consultoria paga.
+Estarei fornecendo suporte apenas por consultoria paga a quem já tem meu contato.
 
 Atendimento gratuito somente por e-mail, ou Issues, aqui no github.
 

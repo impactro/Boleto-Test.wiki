@@ -35,5 +35,5 @@ Antes de eu falar o que pretendo mudar é importante entendermos o cenário orig
 
 ## Código aberto a partir de 14/04/2019:
 
-Agora é tudo aqui pelo github, o código não é só mais meu, mas de todos que quiserem colaborar e ajudar a manter, seguindo as premissas iniciais, assim abri o código como (GPL)[https://pt.wikipedia.org/wiki/GNU_General_Public_License]
+Agora é tudo aqui pelo github, o código não é só mais meu, mas de todos que quiserem colaborar e ajudar a manter, seguindo as premissas iniciais, assim abri o código como [GPL](https://pt.wikipedia.org/wiki/GNU_General_Public_License)
 

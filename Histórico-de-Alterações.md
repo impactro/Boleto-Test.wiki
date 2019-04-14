@@ -2,6 +2,8 @@
 
 Conheça o [Nuget StandardBoletoNet](https://www.nuget.org/packages/StandardBoletoNet/1.7.2)
 
+2019-04-14 Fontes Abertos como GPL
+
 2017-07-02 Último Release
 Algumas correções no Itau
 

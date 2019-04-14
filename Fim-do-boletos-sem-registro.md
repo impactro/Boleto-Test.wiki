@@ -33,8 +33,7 @@ Antes de eu falar o que pretendo mudar é importante entendermos o cenário orig
 
 **Venda de consultoria** será o novo foco, pois integrar está cada vez mais difícil, e se tornou inviável criar um único componente totalmente genérico, compatível com diversos bancos que ainda tenha várias funcionalidades legadas, com inúmeros exemplos, não dá mais, e é isso que a maioria dos clientes que entram em contato pedem: customização e integração!
 
-## E a versão atual? ainda está a venda?
+## Código aberto a partir de 14/04/2019:
 
-**Sim**, os fontes da versão atual continuo comercializando normalmente como estão, cumprindo os requisitos atuais da febraban, com a geração de arquivos de remessa e tratamento dos campos básicos de retorno.
+Agora é tudo aqui pelo github, o código não é só mais meu, mas de todos que quiserem colaborar e ajudar a manter, seguindo as premissas iniciais, assim abri o código como (GPL)[https://pt.wikipedia.org/wiki/GNU_General_Public_License]
 
-Acesse meu site [BoletoASP](http://www.boletoasp.com.br) cadastre-se e faça sua compra
